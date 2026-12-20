@@ -87,7 +87,7 @@ strategy, remain hard for every setup.
 
 Of the 763 judged documents, 280 were judged by hand and 483 were labeled by an LLM. The LLM agreed
 moderately with our own judgements on a sample (Cohen's κ = 0.51), and only its doubtful labels were
-reviewed. The [report](report/main.pdf) has the full method, all variants and the limitations.
+reviewed. The [report](report-67-delivery3.pdf) has the full method, all variants and the limitations.
 
 To reproduce the evaluation, with Solr running and the passage vectors indexed:
 
@@ -104,7 +104,7 @@ To reproduce the evaluation, with Solr running and the passage vectors indexed:
 | [`data/`](data/) | Final collection, intermediate files and statistics |
 | [`solr/`](solr/) | Schema, retrieval setups, judgements, evaluation and web application |
 | [`docs/`](docs/) | Information needs and notes on each approach |
-| [`report/`](report/) | Final report and its LaTeX source |
+| [`report/`](report/) | LaTeX source of the final report |
 
 More detailed guides, in Portuguese: [data pipeline](pipeline/README.md), [Solr and evaluation](solr/README.md)
 and [retrieval approaches](docs/exploracoes.md).

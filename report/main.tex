@@ -52,7 +52,7 @@
 
 \renewcommand{\abstractname}{ABSTRACT}
 \begin{abstract}
-  Formula One history is split between structured results and the free text that explains them. We present Gridly, a search system that joins Jolpica F1 records with English Wikipedia articles into 2058 race, driver, team and circuit documents, indexed in Apache Solr. On thirteen information needs, a tailored schema, field weights and a filter by type raise the MAP from 0.34 for a baseline to 0.54. To test our hypothesis that the hardest needs depend on meaning rather than on exact words, we add semantic and hybrid retrieval, cross-encoder re-ranking, pseudo-relevance feedback and a domain thesaurus, and judge every document that any setup ranks in its top ten, most of the new ones with an LLM checked against our own judgements. Only the thesaurus significantly improves the best lexical setup, by a small margin, and it becomes the final system. Re-ranking helps most in the driver needs, but needs that depend on a cause remain hard for every setup.
+  Formula One history is split between structured results and the free text that explains them. We present Gridly, a search system that joins Jolpica F1 records with English Wikipedia articles into 2058 race, driver, team and circuit documents, indexed in Apache Solr. A tailored schema, field weights and a filter by type raise the MAP from 0.34 for a baseline to 0.54 on thirteen information needs. Semantic retrieval, re-ranking, pseudo-relevance feedback and a thesaurus add little: only the thesaurus significantly helps, by a small margin, and it becomes our final system. Needs that depend on a cause remain hard for every setup.
 \end{abstract}
 
 

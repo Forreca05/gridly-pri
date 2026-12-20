@@ -1,9 +1,8 @@
-# Necessidades de informação — proposta para revisão
+# Necessidades de informação
 
-> **Estado:** proposta para o grupo rever. Nada disto é definitivo.
-> Cada necessidade tem uma descrição em inglês (pronta a copiar para o relatório),
-> critérios de relevância, a query a usar no Solr (M2) e exemplos de documentos
-> relevantes **confirmados à mão** na coleção.
+> Como foram escolhidas as 13 necessidades e exemplos de documentos relevantes **confirmados à mão**
+> na coleção. As queries e os critérios finais, usados na avaliação, estão em
+> [solr/queries.json](../solr/queries.json).
 
 ## Como foram escolhidas
 
@@ -13,14 +12,14 @@
 2. **Cobrem os quatro tipos de documento**: 6 sobre corridas, 2 sobre pilotos, 3 sobre equipas e 2 sobre circuitos.
 3. **Têm variação de vocabulário.** O mesmo conceito aparece escrito de várias formas
    ("undercut", "two-stop strategy", "gambled on not needing a pit stop"), o que torna a
-   pesquisa lexical (BM25) difícil e dá espaço à pesquisa semântica no M3.
+   pesquisa lexical (BM25) difícil e dá espaço à pesquisa semântica.
 4. **Têm resposta na coleção.** Para cada uma procurou-se a coleção e confirmaram-se
    exemplos relevantes.
 
 **Sobre os "candidatos":** são o nº de documentos com uma frase que junta os termos
 principais da necessidade. É uma estimativa com ruído (nem todos são relevantes e há
 relevantes que não usam esses termos), útil só para saber se há material suficiente.
-A relevância a sério é avaliada manualmente no M2.
+A relevância a sério está nos julgamentos, em `solr/qrels/`.
 
 ## Resumo
 
@@ -268,13 +267,3 @@ A relevância a sério é avaliada manualmente no M2.
   - *Nürburgring*: "the F1 drivers decided at the French Grand Prix to boycott the Nürburgring unless major changes were made"
   - *Nivelles-Baulers*: "By 1980 the circuit was deemed too dangerous for car racing"
 - **Nota:** cuidado com falsos positivos. No *Autódromo Internacional Nelson Piquet* e em *Kyalami*, os boicotes e greves referidos tiveram outras causas.
-
----
-
-## Próximos passos
-
-1. **Grupo:** rever as 13, cortar ou juntar as mais fracas e afinar os critérios de relevância.
-2. **Relatório M1:** usar as descrições em inglês na secção "Information needs".
-3. **M2:** para cada necessidade, correr a query nos dois setups do Solr, juntar os
-   top-k de ambos (pooling) e avaliar à mão cada documento como relevante ou não,
-   seguindo os critérios acima. Com isso calculam-se P@k, AP/MAP e as curvas precision-recall.
